@@ -1,14 +1,7 @@
 **SAP HANA para Desenvolvedores ABAP**
 
-## LICENÇA
+# LICENÇA
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Este trabalho está licenciado com uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons - Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional</a>.
-
-# ÍNDICE
-[1. O QUE É SAP HANA?](1.-O-QUE-É-SAP-HANA?)<p> </p>
-[2. TECNOLOGIA EM MEMÓRIA](2.-TECNOLOGIA-EM-MEMÓRIA)<p> </p>
-[2.1 Armazenamento em linhas](##2.1-Armazenamento-em-linhas)<p> </p>
-[2.2 Armazenamento em colunas](##2.2-Armazenamento-em-colunas)<p> </p>
-
 
 # 1. O QUE É SAP HANA?
 HANA significa _High Performance Analytical Appliance_, e podemos traduzir de maneira livre para um Hardware Analítico de Alta Performance. O SAP HANA é uma plataforma de gestão de dados em tempo real. O que a SAP fez foi, utilizando tecnologia e hardware de alta performance, desenvolver um software e posteriormente uma plataforma capaz de executar processos transacionais e tratar dados analíticos independente da origem do dado.

@@ -1,6 +1,13 @@
-SAP HANA para Desenvolvedores ABAP
+**SAP HANA para Desenvolvedores ABAP**
 
-# 1	O QUE É SAP HANA?
+# ÍNDICE
+[1. O QUE É SAP HANA?](1.-O-QUE-É-SAP-HANA?)
+[2. TECNOLOGIA EM MEMÓRIA](2.-TECNOLOGIA-EM-MEMÓRIA)
+[2.1 Armazenamento em linhas](##2.1-Armazenamento-em-linhas)
+[2.2 Armazenamento em colunas](##2.2-Armazenamento-em-colunas)
+
+
+# 1. O QUE É SAP HANA?
 HANA significa _High Performance Analytical Appliance_, e podemos traduzir de maneira livre para um Hardware Analítico de Alta Performance. O SAP HANA é uma plataforma de gestão de dados em tempo real. O que a SAP fez foi, utilizando tecnologia e hardware de alta performance, desenvolver um software e posteriormente uma plataforma capaz de executar processos transacionais e tratar dados analíticos independente da origem do dado.
 
 O cenário anterior ao SAP HANA era um sistema OLTP (_Online Transaction Processing_) para processamento transacional dos sistemas – um ERP ou CRM, por exemplo, e um sistema OLAP (_Online Analytical Processing_) para processamento e tomada de decisões baseadas em informações analíticas – um BW conectado ao sistema OLTP.
@@ -9,7 +16,7 @@ Ele foi introduzido aos produtos SAP no final de 2011. Iniciou com uma solução
 
 O SAP HANA não é apenas um banco de dados em memória, mas uma plataforma completa que compreende desde o armazenamento e replicação de dados, funções de análise de dados, busca de textos, análise preditiva e uma plataforma para desenvolvimento de soluções que permite o desenvolvimento de lógica de negócios na camada de banco de dados, como iremos demonstrar neste treinamento. 
 
-# 2	TECNOLOGIA EM MEMÓRIA
+# 2. TECNOLOGIA EM MEMÓRIA
 No passado, a visão dos fabricantes de software era que com o avanço na velocidade de processamento da CPU os softwares seriam capazes de processar mais rapidamente os programas, melhorando cada vez mais a sua performance com o passar do tempo sem ajustes nos códigos. Mas a velocidade da CPU estagnou. Ao invés de aumentar a velocidade, os fabricantes de hardware começaram a aumentar a quantidade de núcleo por CPU.
 
 Com esta nova realidade, a visão dos fabricantes de software teve que mudar e o desafio agora era revisar seus códigos e garantir que o aumento na velocidade de processamento viria com a melhoria e implementação de novos métodos de programação e algoritmos, como o processamento em paralelo.
@@ -18,55 +25,51 @@ Com a gigante diferença entre o acesso mecânico do dado num HD (hard disk) par
 
 Todo banco de dados relacional possui um padrão para o armazenamento dos dados. Existem duas maneiras de armazenar este dado, uma maneira linear e colunar. 
 
-## 2.1	Armazenamento em linhas
+## 2.1 Armazenamento em linhas
 Os registros da tabela são armazenados linearmente, um após o outro. Leva-se em consideração a sequencia das colunas das tabelas. Ou seja, são gravadas todas as colunas do registro 1, depois todas as colunas do registro 2 e assim por diante:
 
  
-Figura 1 - Tabelas Lineares X Colunares
-(criar figura baseada na de cima)
+> Figura 1 - Tabelas Lineares X Colunares
+> (criar figura)
 
 A vantagem das tabelas lineares, mais utilizadas em sistemas OLTP, é a sua performance na escrita do registro.
 
-## 2.2	Armazenamento em colunas
+## 2.2 Armazenamento em colunas
 Os registros da tabela também são armazenados de maneira linear, um após o outro. A diferença é que a sequência dos registros gravados se leva em consideração as colunas. Ou seja, são gravados todos os registros da coluna A, depois todos os registros da coluna B e assim por diante:
  
-Figura 2 - Tabelas Colunares X Lineares
-(criar figura baseada na de cima)
+> Figura 2 - Tabelas Colunares X Lineares
+> (criar figura)
 
 A vantagem das tabelas colunares, mais utilizadas em sistemas OLAP, é a sua performance na leitura de registro. 
 
 # 3	COMPONENTES DO SAP HANA
 O SAP HANA possui diversos componentes, como podemos ver na figura abaixo:
  
-Figura 3 - Componentes SAP HANA
- (criar figura baseada na de cima)
+> Figura 3 - Componentes SAP HANA
+> (criar figura)
 
-•	Componentes Centrais
-Banco de Dados HANA, SAP HANA Studio, SAP HANA Client, SAP HANA Application Function Libraries
-•	Replicação de Dados
-SAP LT Replication, SAP HANA Direct Extractor Connection, SAP BusinessObjects Data Services
-•	Preparação de Dados
-SAP HANA Client Package for MS Excel, SAP HANA User Interface for Information Access, SAP HANA Information Composer
-•	Componentes do Lifecycle Management
-SAP Host Agent, Software Update Manager for SAP HANA, SAP Solution Manager Diagnostics Agent
+* **Componentes Centrais:** Banco de Dados HANA, SAP HANA Studio, SAP HANA Client, SAP HANA Application Function Libraries;
+* **Replicação de Dados:** SAP LT Replication, SAP HANA Direct Extractor Connection, SAP BusinessObjects Data Services;
+* **Preparação de Dados:** SAP HANA Client Package for MS Excel, SAP HANA User Interface for Information Access, SAP HANA Information Composer;
+* **Componentes do Lifecycle Management:** SAP Host Agent, Software Update Manager for SAP HANA, SAP Solution Manager Diagnostics Agent.
 
 ## 3.1	Banco de Dados SAP HANA
 É um banco de dados relacional em memória, desenvolvido e suportado pela SAP, que possui todas as funções básicas de um banco de dados relacional de mercado, como:
-•	Backup e Recuperação;
-•	SQL standard;
-•	ACID (Atomicidade, Consistência, Isolamento e Durabilidade);
-•	Tabelas lineares, colunares e baseadas em objetos.
+* Backup e Recuperação;
+* SQL standard;
+* ACID (Atomicidade, Consistência, Isolamento e Durabilidade);
+* Tabelas lineares, colunares e baseadas em objetos.
 
 Mas também possui suas características próprias para aprimoramento do uso em memória, processamento paralelo do hardware e combinação de OLAP e OLTP numa mesma plataforma, como:
-•	SQL Script, sua linguagem proprietária de desenvolvimento;
-•	Bibliotecas de funções próprias;
-•	Bibliotecas para análise preditiva.
+* SQL Script, sua linguagem proprietária de desenvolvimento;
+* Bibliotecas de funções próprias;
+* Bibliotecas para análise preditiva.
 
 ## 3.2	IDE para Desenvolvimento
 Podemos desenvolver soluções no SAP HANA utilizando três IDEs:
-	SAP HANA Studio, uma versão enxuta do Eclipse apenas para o SAP HANA;
-	Eclipse Mars e Neon (atualmente), framework com as ferramentas SAP necessárias;
-	SAP HANA IDE web-based, versão browser da IDE de desenvolvimento para SAP HANA.
+* SAP HANA Studio, uma versão enxuta do Eclipse apenas para o SAP HANA;
+* Eclipse Oxygen (atualmente), framework com as ferramentas SAP necessárias;
+* SAP HANA IDE web-based, versão browser da IDE de desenvolvimento para SAP HANA.
 
 Para saber mais sobre as versões disponíveis, acesse: https://tools.hana.ondemand.com e verifique as últimas versões do Eclipse que suportam desenvolvimento ABAP, HANA UI5 e etc, bem como as URL’s para instalação do software necessário no Eclipse.
 

@@ -1,10 +1,13 @@
 **SAP HANA para Desenvolvedores ABAP**
 
+## LICENÇA
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Este trabalho está licenciado com uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons - Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional</a>.
+
 # ÍNDICE
-[1. O QUE É SAP HANA?](1.-O-QUE-É-SAP-HANA?)
-[2. TECNOLOGIA EM MEMÓRIA](2.-TECNOLOGIA-EM-MEMÓRIA)
-[2.1 Armazenamento em linhas](##2.1-Armazenamento-em-linhas)
-[2.2 Armazenamento em colunas](##2.2-Armazenamento-em-colunas)
+[1. O QUE É SAP HANA?](1.-O-QUE-É-SAP-HANA?)<p> </p>
+[2. TECNOLOGIA EM MEMÓRIA](2.-TECNOLOGIA-EM-MEMÓRIA)<p> </p>
+[2.1 Armazenamento em linhas](##2.1-Armazenamento-em-linhas)<p> </p>
+[2.2 Armazenamento em colunas](##2.2-Armazenamento-em-colunas)<p> </p>
 
 
 # 1. O QUE É SAP HANA?
@@ -74,55 +77,56 @@ Podemos desenvolver soluções no SAP HANA utilizando três IDEs:
 Para saber mais sobre as versões disponíveis, acesse: https://tools.hana.ondemand.com e verifique as últimas versões do Eclipse que suportam desenvolvimento ABAP, HANA UI5 e etc, bem como as URL’s para instalação do software necessário no Eclipse.
 
  
-Figura 4. Ferramentas de Desenvolvimento SAP para HANA
+> Figura 4. Ferramentas de Desenvolvimento SAP para HANA
+> (criar figura)
 
 A administração do sistema SAP HANA não é o objetivo deste material, portanto vamos descrever de maneira macro o que pode ser feito no SAP HANA Studio para administração do sistema:
-	Iniciar e parar serviços do banco de dados;
-	Monitoramento do sistema;
-	Alteração da configuração do sistema;
-	Gerenciar usuários e permissões;
-	Configuração do log de auditoria do sistema.
+* Iniciar e parar serviços do banco de dados;
+* Monitoramento do sistema;
+* Alteração da configuração do sistema;
+* Gerenciar usuários e permissões;
+* Configuração do log de auditoria do sistema.
 
 
 ## 3.3	SAP HANA Client
 O SAP HANA Client são as diversas maneiras de conexão ao banco de dados SAP HANA via rede. Podemos conectar ao banco de dados das seguintes maneiras:
-	ODBC (Open Database Connection) e JDBC (Java Database Connection), utilizando o SAP HANA Studio, Eclipse e servidores AS JAVA SAP;
-	ODBO (OLE Database for OLAP), como alguns clients de BI;
-	SQLDBC (SQL Database Connectivity), para uso dos servidores AS ABAP SAP ao sistema SAP HANA.
+* ODBC (Open Database Connection) e JDBC (Java Database Connection), utilizando o SAP HANA Studio, Eclipse e servidores AS JAVA SAP;
+* ODBO (OLE Database for OLAP), como alguns clients de BI;
+* SQLDBC (SQL Database Connectivity), para uso dos servidores AS ABAP SAP ao sistema SAP HANA.
  
-Figura 5 - SAP HANA Client
-(cortar apenas CLIENTS)
+> Figura 5 - SAP HANA Client
+> (criar figura)
 
 ## 3.4	Bibliotecas de Função SAP HANA
 São as bibliotecas que podem aumentar a capacidade de funcionalidades do sistema SAP HANA. Existem dois tipos de bibliotecas desenvolvidas e liberadas pela SAP:
-	BFL (Business Function Library), que possui as funções de negócio;
-	PAL (Predictive Analysis Library), que possui as funções de mineração de dados (data mining) e análise preditiva)
+* BFL (Business Function Library), que possui as funções de negócio;
+* PAL (Predictive Analysis Library), que possui as funções de mineração de dados (_data mining_) e análise preditiva)
 
 
 ## 3.5	Replicação de Dados
 Dependendo da instalação e cenário necessário para implementação do SAP HANA, é necessário replicar os dados do sistema origem ao sistema SAP HANA. Para isto, são utilizadas diferentes ferramentas:
-	SAP Landscape Transformation Replication Server (SAP LT ou SLT), ferramenta baseada em gatilhos (triggers) criados no banco de dados origem e tem um tempo de processamento muito próximo ao tempo real do dado;
-	SAP Data Services, baseada em ETL (Extraction, Transformation and Load) que possui ferramenta gráfica para modelagem e o tempo de processamento depende da configuração dos jobs a serem executados;
-	Direct Extractor Connection (DXC), ferramenta também baseada em ETL direto, sem um middleware entre a origem e o destino do dado e o tempo de processamento também depende da configuração dos jobs.
+* **SAP Landscape Transformation Replication Server** (SAP LT ou SLT), ferramenta baseada em gatilhos (_triggers_) criados no banco de dados origem e tem um tempo de processamento muito próximo ao tempo real do dado;
+* **SAP Data Services**, baseada em ETL (Extraction, Transformation and Load) que possui ferramenta gráfica para modelagem e o tempo de processamento depende da configuração dos jobs a serem executados;
+* **Direct Extractor Connection** (DXC), ferramenta também baseada em ETL direto, sem um middleware entre a origem e o destino do dado e o tempo de processamento também depende da configuração dos jobs.
 
  
-Figura 6 - SAP HANA Replicação
-(cortar apenas DATA REPLICATION	)
+> Figura 6 - SAP HANA Replicação
+> (criar figura)
 
 
 ## 3.6	Acesso Direto ao SAP HANA
 A SAP também disponibiliza ferramentas para acesso e análise dos modelos de dados diretamente no banco de dados do SAP HANA, sem a necessidade de desenvolvimento de relatórios a medida. São elas:
-	SAP HANA Client for MS Excel, um pacote específico para acesso via MS Excel ao modelo de dados HANA;
-	SAP HANA UI for Information Access, 
-	SAP HANA Information Composer, uma alternativa para criação de visões analíticas baseada no browser.
+* **SAP HANA Client** for MS Excel, um pacote específico para acesso via MS Excel ao modelo de dados HANA;
+* **SAP HANA UI** for Information Access, 
+* **SAP HANA Information Composer**, uma alternativa para criação de visões analíticas baseada no browser.
 
 
 ## 3.7	Componentes Lifecycle Management
-O HALM, ou HANA Application Lifecycle Management, é o conjunto de componentes que fazem a gestão do ciclo de vida da solução SAP HANA desde a instalação, manutenção periódica, transporte de mudanças, atualização de componentes e monitoramento diário.
-	On-site Configuration Tool, é a ferramenta para modificações nas instalações do SAP HANA como adicionar um novo hardware, adicionar uma nova biblioteca de funções, configurar a conexão com o SAP Solution Manager e etc;
-	SAP Host Agent, cara servidor SAP HANA roda um Host Agent próprio, possibilitando o monitoramento dos servidores individualmente
-	Software Update Manager, é o software responsável por fazer o download e instalação diretamente do SAP Service MarketPlace;
-	Diagnostics Agent, possibilita ao SAP Solution Manager informações detalhadas do SAP HANA para execução dos processos de monitoramento periódicos como Root Cause Analysis e EarlyWath Alert.
+O HALM, ou _HANA Application Lifecycle Management_, é o conjunto de componentes que fazem a gestão do ciclo de vida da solução SAP HANA desde a instalação, manutenção periódica, transporte de mudanças, atualização de componentes e monitoramento diário.
+* **On-site Configuration Tool**, é a ferramenta para modificações nas instalações do SAP HANA como adicionar um novo hardware, adicionar uma nova biblioteca de funções, configurar a conexão com o SAP Solution Manager e etc;
+* **SAP Host Agent**, cara servidor SAP HANA roda um Host Agent próprio, possibilitando o monitoramento dos servidores individualmente
+* **Software Update Manager**, é o software responsável por fazer o download e instalação diretamente do SAP Service MarketPlace;
+* **Diagnostics Agent**, possibilita ao SAP Solution Manager informações detalhadas do SAP HANA para execução dos processos de monitoramento periódicos como Root Cause Analysis e EarlyWath Alert.
 
  
 # 4	AMBIENTE DE DESENVOLVIMENTO

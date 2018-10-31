@@ -69,7 +69,7 @@ Podemos desenvolver soluções no SAP HANA utilizando três IDEs:
 
 Para saber mais sobre as versões disponíveis, acesse: https://tools.hana.ondemand.com e verifique as últimas versões do Eclipse que suportam desenvolvimento ABAP, HANA UI5 e etc, bem como as URL’s para instalação do software necessário no Eclipse.
 
- 
+![Figura 4. Ferramentas de Desenvolvimento SAP para HANA](https://github.com/diogoccosta/sap_abap/blob/master/pictures/Figura%204.%20Ferramentas%20de%20Desenvolvimento%20SAP%20para%20HANA.png)
 > Figura 4. Ferramentas de Desenvolvimento SAP para HANA
 > (criar figura)
 
